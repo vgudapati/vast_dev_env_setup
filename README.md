@@ -1,5 +1,6 @@
 # README
 
+0. Configure global git user.name and user.email 
 1. Search for the instance that you need
     ```
     vastai search offers "inet_down > 6000 gpu_ram > 75 gpu_ram < 100 gpu_name=A100_SXM4"
@@ -21,4 +22,10 @@
     Port 16730
     User root
     IdentityFile "<user_dir>\.ssh\<private_ssh_key>"
+    ```
+5. Configure global git user.name and user.email 
+    ```
+    git config --global user.name "<username>"
+    git config --global user.email "<email>"
+
     ```
